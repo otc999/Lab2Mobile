@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Lab2Mobile</string>
+
+    <string name="artwork1_label">The starry night</string>
+    <string name="artwork2_label">The Scream</string>
+    <string name="artwork3_label">Geopoliticus child watching the birth of the new man</string>
+
+    <string name="artwork1_author">Vincent van Gogh (1889)</string>
+    <string name="artwork2_author">Edward Munch (1893)</string>
+    <string name="artwork3_author">Salvador Dali (1943)</string>
+
+    <string name="prev_button">Previous</string>
+    <string name="next_button">Next</string>
+
+</resources>
