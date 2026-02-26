@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Lab2Mobile</string>
+
+    <string name="artwork1_label">Звездная ночь</string>
+    <string name="artwork2_label">Крик</string>
+    <string name="artwork3_label">Геополитический ребёнок, наблюдающий за рождением нового человека</string>
+
+    <string name="artwork1_author">Винсент ван Гог (1889)</string>
+    <string name="artwork2_author">Эдвард Мунк (1893)</string>
+    <string name="artwork3_author">Сальвадор Дали (1943)</string>
+
+    <string name="prev_button">Назад</string>
+    <string name="next_button">Вперед</string>
+
+</resources>
